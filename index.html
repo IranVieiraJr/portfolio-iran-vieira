@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Iran Vieira</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h1>Iran Vieira</h1>
+            <ul>
+                <li><a href="#sobre">Sobre mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="sobre">
+            <h2>Sobre mim</h2>
+            <p>
+                Sou Iran Vieira, profissional de comunicação com experiência em publicidade,
+                design, cinema e marketing digital, atuando na criação de soluções que geram
+                resultado real para empresas.
+            </p>
+            <p>
+                Hoje estou cursando Ciência da Computação pela Uninter, com foco em ampliar
+                minha capacidade de entregar projetos mais completos, integrando estratégia,
+                design e tecnologia.
+            </p>
+            <p>
+                Meu trabalho é transformar ideias em soluções que funcionam, tanto na
+                comunicação quanto no ambiente digital.
+            </p>
+        </section>
+
+        <section id="formacao">
+            <h2>Formação</h2>
+            <ul class="lista-formacao">
+                <li>Publicidade - Escola Técnica de Comunicação</li>
+                <li>Cinema - Escola Darcy Ribeiro</li>
+                <li>Design - Unicarioca</li>
+                <li>Google Ads - Escola Brasileira de Marketing Digital</li>
+                <li>Ciência da Computação - Uninter, em andamento</li>
+            </ul>
+        </section>
+
+        <section id="portfolio">
+            <h2>Portfólio</h2>
+            <p>
+                Alguns dos meus trabalhos de criação, design e comunicação podem ser acessados
+                no meu portfólio online.
+            </p>
+            <a class="botao" href="https://www.behance.net/iranvieira" target="_blank">
+                Ver portfólio no Behance
+            </a>
+        </section>
+
+        <section id="contato">
+            <h2>Contato</h2>
+            <p>Entre em contato pelos canais abaixo ou envie uma mensagem pelo formulário.</p>
+
+            <div class="dados-contato">
+                <p><strong>WhatsApp:</strong> (61) 99902-8855</p>
+                <p><strong>E-mail:</strong> iran.vieirajr@gmail.com</p>
+            </div>
+
+            <form id="formContato">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" placeholder="Digite seu nome">
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" placeholder="Digite seu e-mail">
+
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" placeholder="Digite sua mensagem"></textarea>
+
+                <button type="submit">Enviar mensagem</button>
+            </form>
+
+            <p id="mensagemRetorno"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Iran Vieira - Portfólio Pessoal</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
